@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/debobratadey002/MY_LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [2349-design-a-number-container-system](https://github.com/debobratadey002/MY_LEETCODE/tree/master/2349-design-a-number-container-system) |
 ## Counting
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/debobratadey002/MY_LEETCODE/tree/master/1603-design-parking-system) |
+| [2349-design-a-number-container-system](https://github.com/debobratadey002/MY_LEETCODE/tree/master/2349-design-a-number-container-system) |
 ## Trie
 |  |
 | ------- |
@@ -94,4 +96,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0075-sort-colors) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2349-design-a-number-container-system](https://github.com/debobratadey002/MY_LEETCODE/tree/master/2349-design-a-number-container-system) |
+## Ordered Set
+|  |
+| ------- |
+| [2349-design-a-number-container-system](https://github.com/debobratadey002/MY_LEETCODE/tree/master/2349-design-a-number-container-system) |
 <!---LeetCode Topics End-->
