@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0016-3sum-closest) |
+| [0056-merge-intervals](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0136-single-number) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0016-3sum-closest) |
+| [0056-merge-intervals](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0217-contains-duplicate) |
 ## Dynamic Programming
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/debobratadey002/MY_LEETCODE/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
